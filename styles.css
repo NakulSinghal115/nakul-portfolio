@@ -8,5 +8,6 @@
 .portrait-caption{position:absolute;bottom:2%;right:-1%;padding:11px 13px;border:1px solid var(--line);border-radius:9px;background:rgba(10,24,42,.9);font:9px var(--mono);letter-spacing:.12em;color:#a9bdd4;box-shadow:0 12px 34px rgba(0,0,0,.24)}
 .portrait-caption .status-dot{margin-right:7px}
 .contact-inner>div>p:not(.eyebrow){max-width:480px;color:var(--muted);font-size:14px;margin:18px 0 0}
+.contact-address a{color:var(--cyan);border-bottom:1px solid rgba(102,226,242,.35)}
 #email-link[hidden]{display:none}
 @media(max-width:760px){.hero-art{grid-row:1;width:min(310px,82vw);margin-bottom:30px}.portrait-caption{right:-3%;font-size:8px}.portrait-frame{height:90%}}

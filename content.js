@@ -7,8 +7,8 @@ window.PORTFOLIO = {
   bio: "I’m a student who enjoys building with code and creating by hand. I make small web projects, explore ideas like a personal Jarvis assistant, and bring the same curiosity to art and craft.",
   aboutLead: "I like turning ideas into things people can try, whether that means writing code or making something by hand.",
   aboutDetail: "I have experience with HTML, CSS, JavaScript, and Python. My projects include games, a calculator, an Amazon-inspired storefront, a portfolio, and a personal Jarvis assistant. I’m always learning, experimenting, and looking for new ideas to build.",
-  contactCopy: "Have an idea, question, or project to share? Find me on GitHub.",
-  email: "",
+  contactCopy: "Have an idea, question, or project to share? I’d love to hear it.",
+  email: "nakulsinghal1120@gmail.com",
   socials: [
     { label: "GitHub", url: "https://github.com/nakulsinghal115" },
     { label: "LinkedIn", url: "" },
@@ -40,8 +40,18 @@ window.PORTFOLIO = {
   setText('[data-about-detail]', data.aboutDetail); setText('[data-contact-copy]', data.contactCopy);
   setText('[data-year]', new Date().getFullYear());
   const emailLink = document.getElementById('email-link');
-  if (data.email) emailLink.href = `mailto:${data.email}`;
-  else emailLink.hidden = true;
+  const sayHiLink = document.getElementById('say-hi-link');
+  const contactAddress = document.getElementById('contact-address');
+  const contactEmail = document.getElementById('contact-email');
+  if (data.email) {
+    const gmailComposeUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(data.email)}&su=${encodeURIComponent('Project idea')}`;
+    [emailLink, sayHiLink, contactEmail].forEach(link => { link.href = gmailComposeUrl; link.target = '_blank'; link.rel = 'noopener noreferrer'; });
+    contactEmail.textContent = data.email;
+    contactAddress.hidden = false;
+  } else {
+    emailLink.hidden = true;
+    contactAddress.hidden = true;
+  }
   document.getElementById('skills-list').innerHTML = data.skills.map(skill => `<article class="skill-card"><span class="skill-icon" aria-hidden="true">${skill.icon}</span><h3>${skill.name}</h3><p>${skill.detail}</p></article>`).join('');
   document.getElementById('work-count').textContent = `${String(data.projects.length).padStart(2, '0')} PROJECTS`;
   document.getElementById('project-list').innerHTML = data.projects.map((project, index) => {
