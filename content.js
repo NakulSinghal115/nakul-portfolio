@@ -23,9 +23,9 @@ window.PORTFOLIO = {
   projects: [
     { name: "Tic Tac Toe", description: "A classic two-player game built as a coding project.", tag: "GAME / JAVASCRIPT", url: "https://nakulsinghal115.github.io/Tic-Tac-Toe/game.html" },
     { name: "Stone Paper Scissors", description: "A digital take on the familiar hand game.", tag: "GAME / INTERACTIVE", url: "https://nakulsinghal115.github.io/Stone-Paper-Scissors/" },
-    { name: "Amazon Clone", description: "A storefront interface inspired by a popular online shopping experience.", tag: "WEB / FRONTEND", url: "" },
-    { name: "Calculator", description: "A simple calculator for everyday arithmetic.", tag: "WEB / JAVASCRIPT", url: "" },
-    { name: "Personal Portfolio", description: "A home for my projects, interests, and creative work.", tag: "WEB / PERSONAL", url: "" },
+    { name: "Amazon Clone", description: "A storefront interface inspired by a popular online shopping experience.", tag: "WEB / FRONTEND", url: "https://nakulsinghal115.github.io/Amazon/" },
+    { name: "Calculator", description: "A simple calculator for everyday arithmetic.", tag: "WEB / JAVASCRIPT", url: "https://nakulsinghal115.github.io/Calculator/" },
+    { name: "Personal Portfolio", description: "A home for my projects, interests, and creative work.", tag: "WEB / PERSONAL", url: "https://nakulsinghal115.github.io/nakul-portfolio/" },
     { name: "Personal Jarvis", description: "A personal assistant project inspired by helpful voice-driven technology.", tag: "PYTHON / ASSISTANT", url: "" }
   ]
 };
