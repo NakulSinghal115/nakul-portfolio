@@ -26,7 +26,7 @@ window.PORTFOLIO = {
     { name: "Amazon Clone", description: "A storefront interface inspired by a popular online shopping experience.", tag: "WEB / FRONTEND", url: "https://nakulsinghal115.github.io/Amazon/" },
     { name: "Calculator", description: "A simple calculator for everyday arithmetic.", tag: "WEB / JAVASCRIPT", url: "https://nakulsinghal115.github.io/Calculator/" },
     { name: "Personal Portfolio", description: "A home for my projects, interests, and creative work.", tag: "WEB / PERSONAL", url: "https://nakulsinghal115.github.io/nakul-portfolio/" },
-    { name: "Personal Jarvis", description: "A personal assistant project inspired by helpful voice-driven technology.", tag: "PYTHON / ASSISTANT", url: "" }
+    { name: "Personal Jarvis", description: "Under development — a personal AI assistant built with Python.", tag: "PYTHON / ASSISTANT", url: "" }
   ]
 };
 
